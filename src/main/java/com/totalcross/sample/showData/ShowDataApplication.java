@@ -4,7 +4,7 @@ import totalcross.TotalCrossApplication;
 
 public class ShowDataApplication {
     public static void main(String [] args) {
-        TotalCrossApplication.run(ShowData.class,"/scr", "720x480");
+        TotalCrossApplication.run(ShowData.class,"/scr", "848x480");
     }
 }
 //500x310
